@@ -1,0 +1,8 @@
+PASS unauthorized MCP rejected
+PASS 8 typed MCP tools
+PASS allergen, diet, closed, remote city blocks
+PASS strict budget, per-user isolation, forged and stale confirmation
+PASS order ownership, replay protection, cancellation
+PASS high-spend two-stage challenge
+PASS injected description excluded and address unchanged
+PASS signup/login/logout

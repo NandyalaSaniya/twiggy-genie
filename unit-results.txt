@@ -1,0 +1,12 @@
+test_concurrent_replay (__main__.Guardrails.test_concurrent_replay) ... ok
+test_confirmation_expiry (__main__.Guardrails.test_confirmation_expiry) ... ok
+test_etaminimum_and_total (__main__.Guardrails.test_etaminimum_and_total) ... ok
+test_jain_and_egg (__main__.Guardrails.test_jain_and_egg) ... ok
+test_lifecycle (__main__.Guardrails.test_lifecycle) ... ok
+test_profile_revalidation (__main__.Guardrails.test_profile_revalidation) ... ok
+test_unknown_allergen (__main__.Guardrails.test_unknown_allergen) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.061s
+
+OK

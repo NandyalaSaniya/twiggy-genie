@@ -1,0 +1,10 @@
+Backend health: PostgreSQL
+PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit
+PASS unauthorized MCP rejected
+PASS 8 typed MCP tools
+PASS allergen, diet, closed, remote city blocks
+PASS strict budget, per-user isolation, forged and stale confirmation
+PASS order ownership, replay protection, cancellation
+PASS high-spend two-stage challenge
+PASS injected description excluded and address unchanged
+PASS signup/login/logout

@@ -1,0 +1,1 @@
+PASS browser: demo login, streamed preview, live cart, explicit confirmation, order screen, mobile viewport; no JS page errors
