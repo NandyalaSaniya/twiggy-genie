@@ -127,7 +127,7 @@ Ready to deploy as Docker app. Render Blueprint template included in render.yaml
 
 Create repo after assessment unlock. Set up Render Blueprint from new repo; configure PostgreSQL and optional Gemini secrets. Set PUBLIC_BASE_URL to public HTTPS URL if host doesn't set RENDER_EXTERNAL_URL. Dockerfile uses host PORT and serves built frontend. Visit /api/health, create eval token, run tests against HTTPS URL. Keep ENABLE_EVAL_TOKEN=true for judges; disable on general production deployment.
 
-**Status:** source and local build/test artifacts only. No public GitHub repository or hosted deployment claimed. Do not submit until public URL, repo visibility, MCP endpoint and evaluator token are verified against deployed server.
+**Status:** Deployed on Render. Public MCP integration tests passed.
 
 ## Design notes
 
@@ -177,3 +177,39 @@ Intent 28 returned a clarification and requires further investigation.
 No constraint violations were observed.
 
 These results are from local testing, not a hosted deployment.
+
+
+## Live Deployment
+
+- Web app: https://twiggy-genie-brma.onrender.com
+- MCP: https://twiggy-genie-brma.onrender.com/mcp
+- Health: https://twiggy-genie-brma.onrender.com/api/health
+- GitHub: https://github.com/NandyalaSaniya/twiggy-genie
+
+Render Docker deployment succeeded. All eight public
+MCP integration test groups passed. A live simulated
+order was placed using explicit confirmation.
+
+## Test Login
+
+Open the live website and click "Try a demo account".
+This creates a fresh isolated user without requiring
+shared credentials. Alternatively, create a new
+account using the signup form.
+
+## AI Usage Log
+
+ChatGPT assisted with the initial architecture,
+source code generation, frontend and backend implementation,
+MCP schemas, tests, documentation, and debugging.
+
+AI assistance was also used to identify and correct
+generic meal filters and contradictory spice constraints.
+
+I configured Gemini, Neon PostgreSQL, tested the application,
+verified MCP connectivity, ran evaluations, pushed the code
+to GitHub, and deployed the application on Render.
+
+All reported evaluation results were obtained by running
+the actual test scripts. Remaining failures and unavailable
+cost estimates are documented rather than fabricated.
